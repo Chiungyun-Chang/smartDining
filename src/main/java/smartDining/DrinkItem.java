@@ -1,5 +1,9 @@
 package smartDining;
 
+/**
+ * @author Chiungyun
+ */
+
 public class DrinkItem extends MenuItem {
     private String cupSize; 
 

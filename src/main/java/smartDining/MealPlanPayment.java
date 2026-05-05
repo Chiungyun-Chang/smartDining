@@ -1,5 +1,9 @@
 package smartDining;
 
+/**
+ * @author Chiungyun
+ */
+
 public class MealPlanPayment extends Payment {
     
     public MealPlanPayment(double amount) {

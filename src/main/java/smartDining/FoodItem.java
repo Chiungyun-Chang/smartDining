@@ -1,5 +1,9 @@
 package smartDining;
 
+/**
+ * @author Chiungyun
+ */
+
 public class FoodItem extends MenuItem {
     
     public FoodItem(String itemId, String name, double basePrice) {

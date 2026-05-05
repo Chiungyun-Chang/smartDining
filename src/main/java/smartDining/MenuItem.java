@@ -1,5 +1,9 @@
 package smartDining;
 
+/**
+ * @author Chiungyun
+ */
+
 public abstract class MenuItem {
     private String itemId;
     private String name;

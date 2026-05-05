@@ -1,5 +1,9 @@
 package smartDining;
 
+/**
+ * @author Chiungyun
+ */
+
 public class CreditCardPayment extends Payment {
     
     public CreditCardPayment(double amount) {

@@ -1,5 +1,9 @@
 package smartDining;
 
+/**
+ * @author Chiungyun
+ */
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -7,10 +11,6 @@ public class OrderManager {
     private static final List<Order> activeOrders = new ArrayList<>();
     private static final List<Runnable> listeners = new ArrayList<>();
 
-    public interface OrderUpdateListener {
-        void onOrdersUpdated();
-    }
-    
     public static void addOrder(Order order) {
         activeOrders.add(order);
         notifyListeners();
